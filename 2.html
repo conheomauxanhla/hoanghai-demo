@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hoàng Hải Sport</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <div><img class="logo" src="images/logo.png" alt="Logo"></div>
+      <nav class="topnav">
+        <a href="#">Câu lạc bộ</a>
+        <a href="#">Đội tuyển</a>
+        <a href="#">Giải</a>
+        <a href="#">BST</a>
+        <a href="#">Sale</a>
+      </nav>
+
+      <div class="search-cart">
+        <input id="searchInput" class="search" placeholder="Tìm kiếm..." />
+        <button class="icon-btn">♡</button>
+        <button class="icon-btn">🛒</button>
+      </div>
+    </div>
+
+
+  <main class="container">
+    <aside class="sidebar">
+      <div class="filter-title">Bộ lọc</div>
+
+      <section class="filter">
+        
+        <ul>
+          <li>Câu lạc bộ</li>
+          <li>Đội tuyển</li>
+          <li>Giải</li>
+          <li>BST</li>
+          <li>Sale</li>
+          </ul>
+      </section>
+
+    </aside>
+
+ 
+      <div class="product-grid">
+        <!-- Product card 1 -->
+        <article class="card" data-name="1">
+          <div class="media">
+            <img src="https://picsum.photos/seed/p1/800/900" alt="product 1" />
+            <span class="badge">Bestseller</span>
+          </div>
+          <div class="meta">
+            <h3>F.C. Barcelona 2025/26 Stadium Home</h3>
+            <p class="desc">Men's Nike Dri-FIT Football Replica Long-Sleeve Shirt</p>
+            <div class="price">2,859,000₫</div>
+          </div>
+        </article>
+
+        <!-- Product card 2 -->
+        <article class="card">
+          <div class="media">
+            <img src="https://picsum.photos/seed/p2/800/900" alt="product 2" />
+            <span class="badge yellow">Bestseller</span>
+          </div>
+          <div class="meta">
+            <h3>Los Angeles Lakers Icon Edition</h3>
+            <p class="desc">Men's Nike Dri-FIT NBA Swingman Jersey</p>
+            <div class="price">2,709,000₫</div>
+          </div>
+        </article>
+
+        <!-- Product card 3 -->
+        <article class="card">
+          <div class="media">
+            <img src="https://picsum.photos/seed/p3/800/900" alt="product 3" />
+            <span class="badge">Bestseller</span>
+          </div>
+          <div class="meta">
+            <h3>Chelsea F.C. 2025/26 Match Third</h3>
+            <p class="desc">Men's Nike Dri-FIT ADV Total 90 Football Authentic Shirt</p>
+            <div class="price">3,779,000₫</div>
+          </div>
+        </article>
+
+        <!-- Product card 4 -->
+        <article class="card">
+          <div class="media">
+            <img src="https://picsum.photos/seed/p4/800/900" alt="product 4" />
+          </div>
+          <div class="meta">
+            <h3>Paris Saint-Germain Jersey</h3>
+            <p class="desc">Home Kit Replica</p>
+            <div class="price">1,999,000₫</div>
+          </div>
+        </article>
+
+        <!-- Product card 5 -->
+        <article class="card">
+          <div class="media">
+            <img src="https://picsum.photos/seed/p5/800/900" alt="product 5" />
+            <span class="badge">New</span>
+          </div>
+          <div class="meta">
+            <h3>Memphis Grizzlies Icon Jersey</h3>
+            <p class="desc">Men's Swingman Jersey</p>
+            <div class="price">2,499,000₫</div>
+          </div>
+        </article>
+
+        <!-- Product card 6 -->
+        <article class="card">
+          <div class="media">
+            <img src="https://picsum.photos/seed/p6/800/900" alt="product 6" />
+          </div>
+          <div class="meta">
+            <h3>Training Tee</h3>
+            <p class="desc">Lightweight training top</p>
+            <div class="price">899,000₫</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Hoàng Hải Sport</p>
+  </footer>
+
+  <script>
+    // small interactivity
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('toggleFilters').addEventListener('click', function(){
+      document.querySelector('.sidebar').classList.toggle('open');
+    });
+  </script>
+  <script src="script/script.js"></script>
+</body>
+</html>
